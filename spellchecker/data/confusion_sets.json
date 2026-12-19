@@ -1,0 +1,24 @@
+{
+  "_comment": "Sets of real words that are commonly typed in place of one another (homophones and near-homophones). Every member of a set is offered as a candidate for every other member, even when the edit distance is larger than 1.",
+  "sets": [
+    ["their", "there", "they're"], ["to", "too", "two"], ["your", "you're"], ["its", "it's"],
+    ["then", "than"], ["affect", "effect"], ["accept", "except"], ["piece", "peace"],
+    ["weather", "whether"], ["principal", "principle"], ["loose", "lose"], ["quiet", "quite", "quit"],
+    ["desert", "dessert"], ["brake", "break"], ["hear", "here"], ["write", "right", "rite"],
+    ["know", "no", "now"], ["new", "knew"], ["weak", "week"], ["meat", "meet"],
+    ["plain", "plane"], ["sight", "site", "cite"], ["stationary", "stationery"],
+    ["complement", "compliment"], ["advice", "advise"], ["practice", "practise"],
+    ["passed", "past"], ["threw", "through"], ["were", "where", "we're"], ["whose", "who's"],
+    ["bare", "bear"], ["flour", "flower"], ["sea", "see"], ["son", "sun"], ["tail", "tale"],
+    ["wait", "weight"], ["waist", "waste"], ["mail", "male"], ["sale", "sail"],
+    ["buy", "by", "bye"], ["for", "four", "fore"], ["hole", "whole"], ["hour", "our"],
+    ["one", "won"], ["pair", "pear"], ["role", "roll"], ["steal", "steel"],
+    ["patience", "patients"], ["presence", "presents"], ["allowed", "aloud"],
+    ["board", "bored"], ["coarse", "course"], ["council", "counsel"], ["dual", "duel"],
+    ["fair", "fare"], ["heal", "heel"], ["lead", "led"], ["minor", "miner"],
+    ["form", "from"], ["trial", "trail"], ["angel", "angle"], ["diary", "dairy"],
+    ["casual", "causal"], ["united", "untied"], ["sacred", "scared"], ["being", "begin"],
+    ["dose", "does"], ["of", "off"], ["lose", "loss"], ["breath", "breathe"],
+    ["personal", "personnel"], ["access", "excess"], ["later", "latter"], ["altar", "alter"]
+  ]
+}

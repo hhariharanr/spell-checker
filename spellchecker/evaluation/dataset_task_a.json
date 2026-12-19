@@ -1,0 +1,54 @@
+{
+  "description": "Task A labelled evaluation dataset: 36 sentences, 6 per category. 'expected' is the gold corrected sentence (token-aligned with 'original'). 'acceptable' lists other corrections that are also counted as correct for a given typed word.",
+  "categories": {
+    "non-word": "Non-word spelling errors (one per sentence; insertion, deletion, substitution, transposition)",
+    "real-word": "Real-word errors: a valid word used in the wrong context",
+    "multiple": "Sentences containing several spelling errors",
+    "ambiguous": "Misspellings with several plausible candidates; the context decides",
+    "proper-domain": "Proper nouns and domain-specific terminology that must not be changed",
+    "correct": "Correct sentences that require no modification"
+  },
+  "items": [
+    {"id": "A01", "category": "non-word", "error_type": "transposition", "original": "Please beleive me when I say the report is ready.", "expected": "Please believe me when I say the report is ready."},
+    {"id": "A02", "category": "non-word", "error_type": "deletion", "original": "The comittee will meet again on Monday.", "expected": "The committee will meet again on Monday."},
+    {"id": "A03", "category": "non-word", "error_type": "insertion", "original": "Tomorrow we will visit the musseum of modern art.", "expected": "Tomorrow we will visit the museum of modern art."},
+    {"id": "A04", "category": "non-word", "error_type": "substitution", "original": "The results were definately better than last year.", "expected": "The results were definitely better than last year."},
+    {"id": "A05", "category": "non-word", "error_type": "deletion", "original": "She works in a large restarant near the station.", "expected": "She works in a large restaurant near the station."},
+    {"id": "A06", "category": "non-word", "error_type": "phonetic", "original": "It is necesary to submit the form before Friday.", "expected": "It is necessary to submit the form before Friday."},
+
+    {"id": "A07", "category": "real-word", "original": "The heavy rain will effect the harvest this year.", "expected": "The heavy rain will affect the harvest this year."},
+    {"id": "A08", "category": "real-word", "original": "I do not no the answer to that question.", "expected": "I do not know the answer to that question."},
+    {"id": "A09", "category": "real-word", "original": "The dog wagged its tale when we came home.", "expected": "The dog wagged its tail when we came home."},
+    {"id": "A10", "category": "real-word", "original": "We walked along the beach and swam in the see.", "expected": "We walked along the beach and swam in the sea."},
+    {"id": "A11", "category": "real-word", "original": "Please check weather the door is locked.", "expected": "Please check whether the door is locked."},
+    {"id": "A12", "category": "real-word", "original": "The parcel was sent form Delhi to Chennai.", "expected": "The parcel was sent from Delhi to Chennai."},
+
+    {"id": "A13", "category": "multiple", "original": "The studnt forgot to bring his notbook to the libary.", "expected": "The student forgot to bring his notebook to the library."},
+    {"id": "A14", "category": "multiple", "original": "We recieved the invoce and payed it the same day.", "expected": "We received the invoice and paid it the same day."},
+    {"id": "A15", "category": "multiple", "original": "Their was a long queu outside the cinma.", "expected": "There was a long queue outside the cinema."},
+    {"id": "A16", "category": "multiple", "original": "The enginer fixed the machne befor lunch.", "expected": "The engineer fixed the machine before lunch."},
+    {"id": "A17", "category": "multiple", "original": "My sister is studing chemestry at the univercity.", "expected": "My sister is studying chemistry at the university."},
+    {"id": "A18", "category": "multiple", "original": "The docter told the pateint to rest for too weeks.", "expected": "The doctor told the patient to rest for two weeks."},
+
+    {"id": "A19", "category": "ambiguous", "original": "He hit the bal over the fence.", "expected": "He hit the ball over the fence."},
+    {"id": "A20", "category": "ambiguous", "original": "She poured the milk into a tal glass.", "expected": "She poured the milk into a tall glass."},
+    {"id": "A21", "category": "ambiguous", "original": "The cat sat on the mst by the door.", "expected": "The cat sat on the mat by the door."},
+    {"id": "A22", "category": "ambiguous", "original": "We need to by more rice for dinner.", "expected": "We need to buy more rice for dinner."},
+    {"id": "A23", "category": "ambiguous", "original": "The ship sailed into the prt at dawn.", "expected": "The ship sailed into the port at dawn."},
+    {"id": "A24", "category": "ambiguous", "original": "I like to red books about history.", "expected": "I like to read books about history."},
+
+    {"id": "A25", "category": "proper-domain", "original": "Srinivasa Ramanujan was born in Erode in Tamil Nadu.", "expected": "Srinivasa Ramanujan was born in Erode in Tamil Nadu."},
+    {"id": "A26", "category": "proper-domain", "original": "The tokenizer splits the text before the embeddings are computed.", "expected": "The tokenizer splits the text before the embeddings are computed."},
+    {"id": "A27", "category": "proper-domain", "original": "The NLP team fine-tuned BERT on a GPU cluster.", "expected": "The NLP team fine-tuned BERT on a GPU cluster."},
+    {"id": "A28", "category": "proper-domain", "original": "The doctor prescribed amoxicillin and ibuprofen for the infection.", "expected": "The doctor prescribed amoxicillin and ibuprofen for the infection."},
+    {"id": "A29", "category": "proper-domain", "original": "Infosys and Wipro opened new offices in Hyderabad.", "expected": "Infosys and Wipro opened new offices in Hyderabad."},
+    {"id": "A30", "category": "proper-domain", "original": "We store the logs in PostgreSQL and cache them in Redis.", "expected": "We store the logs in PostgreSQL and cache them in Redis."},
+
+    {"id": "A31", "category": "correct", "original": "The committee accepted the proposal without any changes.", "expected": "The committee accepted the proposal without any changes."},
+    {"id": "A32", "category": "correct", "original": "I know that the sea is rough in winter.", "expected": "I know that the sea is rough in winter."},
+    {"id": "A33", "category": "correct", "original": "Their new house has two bedrooms and a small garden.", "expected": "Their new house has two bedrooms and a small garden."},
+    {"id": "A34", "category": "correct", "original": "He told a long tale about a fox with a red tail.", "expected": "He told a long tale about a fox with a red tail."},
+    {"id": "A35", "category": "correct", "original": "Whether we travel tomorrow depends on the weather.", "expected": "Whether we travel tomorrow depends on the weather."},
+    {"id": "A36", "category": "correct", "original": "Please buy some bread on your way home from work.", "expected": "Please buy some bread on your way home from work."}
+  ]
+}

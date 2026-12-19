@@ -1,0 +1,99 @@
+sentence_id,category,sentence,original_word,error_type,decision,rank,candidate,edit_distance,lexical_similarity,phonetic_similarity,frequency_score,context_log_probability,contextual_relevance,lexical_only_score,final_score,recommended,expected
+B01,single-obvious,The meeting has been moved to tommorow afternoon.,tommorow,non-word,corrected,1,tomorrow,2,0.75,1.0,0.7064,-5.3809,1.0,0.4706,0.8706,tomorrow,tomorrow
+B02,single-obvious,We must protect the enviroment for our children.,enviroment,non-word,corrected,1,environment,1,0.9091,0.5,0.7727,-3.3878,0.8638,0.4909,0.8364,environment,environment
+B02,single-obvious,We must protect the enviroment for our children.,enviroment,non-word,corrected,2,environments,2,0.8333,0.0,0.6874,-8.929,0.1362,0.4021,0.4566,environment,environment
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,1,separate,1,0.875,1.0,0.7292,-4.0721,0.6429,0.5229,0.7801,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,2,separated,2,0.7778,0.5,0.6743,-8.3743,0.1532,0.4285,0.4898,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,3,desperate,2,0.7778,0.5,0.6726,-11.4571,0.0548,0.4284,0.4503,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,4,separates,2,0.7778,0.5,0.6115,-11.2891,0.058,0.4223,0.4455,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,5,operate,2,0.75,0.5,0.7006,-12.0703,0.0447,0.4201,0.4379,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,6,serrate,2,0.75,0.5,0.4489,-22.6929,0.0013,0.3949,0.3954,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,7,septate,2,0.75,0.5,0.4162,-19.0171,0.0044,0.3916,0.3934,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,8,temperate,2,0.7778,0.0,0.586,-13.6834,0.0261,0.3697,0.3802,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,9,generate,2,0.75,0.0,0.7003,-16.7047,0.0095,0.37,0.3738,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,10,sewerage,2,0.75,0.0,0.5742,-21.4341,0.002,0.3574,0.3582,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,11,federate,2,0.75,0.0,0.4755,-21.0382,0.0022,0.3475,0.3484,separate,separate
+B03,single-obvious,Keep the raw and cooked food in seperate boxes.,seperate,non-word,corrected,12,venerate,2,0.75,0.0,0.4559,-24.1525,0.0008,0.3456,0.3459,separate,separate
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,1,pen,1,0.6667,0.5,0.6961,-4.0683,0.535,0.3863,0.6003,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,2,pin,1,0.6667,0.5,0.7139,-8.9176,0.1063,0.3881,0.4306,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,3,pan,1,0.6667,0.5,0.7081,-11.2221,0.0493,0.3875,0.4072,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,4,pun,1,0.6667,0.5,0.5899,-11.1944,0.0497,0.3757,0.3955,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,5,on,1,0.5,0.5,0.9238,-8.9498,0.1051,0.3424,0.3844,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,6,in,1,0.5,0.5,0.9579,-10.009,0.0738,0.3458,0.3753,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,7,pwn,1,0.6667,0.5,0.5054,-17.0581,0.007,0.3672,0.37,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,8,an,1,0.5,0.5,0.8859,-12.2011,0.0356,0.3386,0.3528,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,9,jpn,1,0.6667,0.0,0.5901,-23.0458,0.001,0.3257,0.3261,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,10,pm,1,0.5,0.0,0.8473,-12.7286,0.0298,0.2847,0.2967,pen,pen
+B04,multiple-plausible,She wrote the letter with a blue pn.,pn,non-word,corrected,11,pc,1,0.5,0.0,0.7898,-16.9125,0.0074,0.279,0.2819,pen,pen
+B05,multiple-plausible,The farmer milked the cw every morning.,cw,non-word,corrected,1,cow,1,0.6667,1.0,0.6674,-3.0308,0.958,0.4334,0.8166,cow,cow
+B05,multiple-plausible,The farmer milked the cw every morning.,cw,non-word,corrected,2,caw,1,0.6667,1.0,0.5274,-20.4452,0.0029,0.4194,0.4206,cow,cow
+B05,multiple-plausible,The farmer milked the cw every morning.,cw,non-word,corrected,3,co,1,0.5,1.0,0.7775,-14.5606,0.0205,0.3778,0.386,cow,cow
+B05,multiple-plausible,The farmer milked the cw every morning.,cw,non-word,corrected,4,cwt,1,0.6667,0.5,0.5668,-21.6361,0.0019,0.3734,0.3741,cow,cow
+B05,multiple-plausible,The farmer milked the cw every morning.,cw,non-word,corrected,5,cwm,1,0.6667,0.5,0.5401,-24.805,0.0007,0.3707,0.3709,cow,cow
+B05,multiple-plausible,The farmer milked the cw every morning.,cw,non-word,corrected,6,cd,1,0.5,0.5,0.799,-15.318,0.0159,0.3299,0.3363,cow,cow
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,1,car,1,0.6667,1.0,0.8127,-1.2888,0.8926,0.4479,0.805,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,2,cry,1,0.6667,1.0,0.6817,-16.3038,0.006,0.4348,0.4372,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,3,cur,1,0.6667,1.0,0.633,-15.8071,0.0071,0.43,0.4328,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,4,cor,1,0.6667,1.0,0.6357,-16.5287,0.0056,0.4302,0.4325,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,5,cir,1,0.6667,0.5,0.649,-15.9037,0.0068,0.3816,0.3843,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,6,cdr,1,0.6667,0.5,0.6298,-15.1617,0.0088,0.3796,0.3832,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,7,ctr,1,0.6667,0.5,0.6444,-18.4801,0.0029,0.3811,0.3823,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,8,scr,1,0.6667,0.5,0.6167,-16.6769,0.0053,0.3783,0.3805,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,9,chr,1,0.6667,0.5,0.6146,-18.8081,0.0026,0.3781,0.3792,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,10,or,1,0.5,0.5,0.9083,-12.8285,0.0191,0.3408,0.3484,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,11,cd,1,0.5,0.5,0.799,-11.5545,0.0291,0.3299,0.3416,car,car
+B06,multiple-plausible,He parked the cr in front of the garage.,cr,non-word,corrected,12,co,1,0.5,0.5,0.7775,-13.708,0.0142,0.3278,0.3334,car,car
+B07,wrong-context,The teacher asked the class to be quite.,quite,real-word,corrected,1,quiet,1,0.8,1.0,0.697,-4.2533,0.6975,0.4897,0.7687,quiet,quiet
+B07,wrong-context,The teacher asked the class to be quite.,quite,real-word,corrected,2,quite,0,1.0,1.0,0.7496,-14.2199,0.0252,0.575,0.585,quiet,quiet
+B07,wrong-context,The teacher asked the class to be quite.,quite,real-word,corrected,3,quit,1,0.8,1.0,0.6767,-7.9529,0.2032,0.4877,0.569,quiet,quiet
+B07,wrong-context,The teacher asked the class to be quite.,quite,real-word,corrected,4,quote,1,0.8,1.0,0.7858,-12.9658,0.0382,0.4986,0.5139,quiet,quiet
+B07,wrong-context,The teacher asked the class to be quite.,quite,real-word,corrected,5,suite,1,0.8,0.5,0.7383,-13.1575,0.0359,0.4438,0.4582,quiet,quiet
+B08,wrong-context,We ate chocolate ice cream for desert.,desert,real-word,corrected,1,dessert,1,0.8571,1.0,0.6409,-1.579,0.9843,0.5069,0.9007,dessert,dessert
+B08,wrong-context,We ate chocolate ice cream for desert.,desert,real-word,corrected,2,desert,0,1.0,1.0,0.6944,-13.9943,0.0157,0.5694,0.5757,dessert,dessert
+B09,wrong-context,The plain landed safely at the airport.,plain,real-word,corrected,1,plane,2,0.6,1.0,0.6996,-1.6461,0.9205,0.41,0.7781,plane,plane
+B09,wrong-context,The plain landed safely at the airport.,plain,real-word,corrected,2,plain,0,1.0,1.0,0.7116,-14.4177,0.013,0.5712,0.5764,plane,plane
+B09,wrong-context,The plain landed safely at the airport.,plain,real-word,corrected,3,plan,1,0.8,1.0,0.7918,-10.9128,0.0419,0.4992,0.5159,plane,plane
+B09,wrong-context,The plain landed safely at the airport.,plain,real-word,corrected,4,pain,1,0.8,0.5,0.7357,-12.515,0.0246,0.4436,0.4534,plane,plane
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,1,hear,2,0.5,1.0,0.7406,-0.0081,0.9737,0.3741,0.7635,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,2,here,0,1.0,1.0,0.8496,-16.267,0.0043,0.585,0.5867,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,3,her,1,0.75,1.0,0.8291,-15.9437,0.0048,0.4829,0.4848,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,4,hire,1,0.75,1.0,0.7299,-16.1185,0.0045,0.473,0.4748,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,5,hero,1,0.75,1.0,0.6842,-20.3943,0.0011,0.4684,0.4689,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,6,there,1,0.8,0.5,0.8535,-17.7369,0.0026,0.4553,0.4564,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,7,where,1,0.8,0.5,0.8256,-15.799,0.005,0.4526,0.4546,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,8,were,1,0.75,0.5,0.8449,-18.0081,0.0024,0.4345,0.4355,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,9,mere,1,0.75,0.5,0.6623,-20.24,0.0011,0.4162,0.4167,hear,hear
+B10,phonetic,I can here the music from my room.,here,real-word,corrected,10,herb,1,0.75,0.5,0.6535,-23.9354,0.0003,0.4154,0.4155,hear,hear
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,1,pen,1,0.6667,0.5,0.6961,-5.6677,0.3887,0.3863,0.5417,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,2,pin,1,0.6667,0.5,0.7139,-7.8267,0.1893,0.3881,0.4638,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,3,pan,1,0.6667,0.5,0.7081,-9.1222,0.1229,0.3875,0.4366,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,4,pun,1,0.6667,0.5,0.5899,-14.9311,0.0177,0.3757,0.3827,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,5,pwn,1,0.6667,0.5,0.5054,-19.9373,0.0033,0.3672,0.3685,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,6,in,1,0.5,0.5,0.9579,-12.4753,0.0402,0.3458,0.3619,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,7,on,1,0.5,0.5,0.9238,-12.3097,0.0425,0.3424,0.3594,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,8,an,1,0.5,0.5,0.8859,-14.0656,0.0237,0.3386,0.348,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,9,jpn,1,0.6667,0.0,0.5901,-21.1706,0.0022,0.3257,0.3266,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,10,pm,1,0.5,0.0,0.8473,-10.1439,0.0874,0.2847,0.3197,pen,pen|pen|pan|pin
+B16,undetermined,He picked up the pn.,pn,non-word,corrected,11,pc,1,0.5,0.0,0.7898,-10.3306,0.0821,0.279,0.3118,pen,pen|pen|pan|pin
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,1,beach,1,0.8,1.0,0.7742,-3.6383,0.3997,0.4974,0.6573,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,2,bench,1,0.8,0.5,0.6709,-2.7896,0.5304,0.4371,0.6492,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,3,beech,1,0.8,1.0,0.6143,-13.0621,0.0173,0.4814,0.4883,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,4,bach,1,0.75,1.0,0.6453,-14.7958,0.0097,0.4645,0.4684,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,5,tech,1,0.75,0.5,0.769,-13.7379,0.0138,0.4269,0.4324,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,6,beth,1,0.75,0.5,0.658,-14.3289,0.0113,0.4158,0.4203,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,7,beck,1,0.75,0.5,0.6399,-13.4828,0.015,0.414,0.42,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,8,belch,1,0.8,0.5,0.4883,-22.6945,0.0007,0.4188,0.4191,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,9,mech,1,0.75,0.5,0.597,-22.668,0.0007,0.4097,0.41,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,10,lech,1,0.75,0.5,0.5313,-23.2657,0.0006,0.4031,0.4034,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,11,zech,1,0.75,0.5,0.4832,-23.6621,0.0005,0.3983,0.3985,beach,bench|bench|beach
+B17,undetermined,We sat on the bech for an hour.,bech,non-word,uncertain,12,sech,1,0.75,0.5,0.4408,-24.6379,0.0004,0.3941,0.3942,beach,bench|bench|beach
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,1,men,1,0.6667,1.0,0.7951,-5.9863,0.4262,0.4462,0.6167,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,2,man,1,0.6667,1.0,0.7968,-7.9869,0.2188,0.4464,0.5339,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,3,mon,1,0.6667,1.0,0.7584,-11.3668,0.0709,0.4425,0.4709,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,4,min,1,0.6667,1.0,0.7432,-13.0205,0.0409,0.441,0.4573,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,5,mun,1,0.6667,1.0,0.5634,-19.8546,0.0042,0.423,0.4247,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,6,in,1,0.5,0.5,0.9579,-12.0669,0.0562,0.3458,0.3683,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,7,on,1,0.5,0.5,0.9238,-12.3747,0.0507,0.3424,0.3626,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,8,me,1,0.5,0.5,0.8446,-11.6618,0.0643,0.3345,0.3602,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,9,an,1,0.5,0.5,0.8859,-13.4813,0.035,0.3386,0.3526,men,man|man|men
+B18,undetermined,The mn arrived late.,mn,non-word,corrected,10,my,1,0.5,0.5,0.8708,-13.6791,0.0328,0.3371,0.3502,men,man|man|men

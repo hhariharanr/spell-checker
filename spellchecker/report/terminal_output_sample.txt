@@ -1,0 +1,27 @@
+Loading language resources and the contextual model ...
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 16584.46it/s]
+Ready. Lexicon: 82840 words. Contextual model: distilbert-base-uncased (masked language model)
+Open http://127.0.0.1:5055 in a browser.
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5055
+[33mPress CTRL+C to quit[0m
+
+========================================================================
+SPELL CHECK (automatic recommendations)
+========================================================================
+ORIGINAL : I recieve the letter form my freind. Their going to the libary.
+CORRECTED: I receive the letter from my friend. Their going to the library.
+  - recieve        [non-word, corrected] -> receive   ranking: receive=0.614, received=0.481, retrieve=0.477, relieve=0.466
+  - form           [real-word, corrected] -> from   ranking: from=0.830, form=0.587, forum=0.502, for=0.490
+  - freind         [non-word, corrected] -> friend   ranking: friend=0.625, friends=0.522, find=0.447, fred=0.402
+  - libary         [non-word, corrected] -> library   ranking: library=0.662, liberty=0.443, libra=0.426, libero=0.423
+========================================================================
+
+========================================================================
+SPELL CHECK (automatic recommendations)
+========================================================================
+ORIGINAL : Dr Ramanujan deployed the model on Kubernetes using PyTorch with Zomato.
+CORRECTED: Dr Ramanujan deployed the model on Kubernetes using PyTorch with Zomato.
+========================================================================

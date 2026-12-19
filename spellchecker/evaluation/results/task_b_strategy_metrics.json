@@ -1,0 +1,434 @@
+{
+  "flagged_words": 13,
+  "with_candidates": 13,
+  "hard_cases": 10,
+  "strategy_1_lexical": {
+    "C1_decision_consistency": {
+      "passed": 6,
+      "of": 13,
+      "rate": 0.462
+    },
+    "C2_tie_resolution": {
+      "passed": 0,
+      "of": 10,
+      "rate": 0.0
+    },
+    "C3_contextual_relevance": {
+      "passed": 0,
+      "of": 13,
+      "rate": 0.0
+    }
+  },
+  "strategy_2_combined": {
+    "C1_decision_consistency": {
+      "passed": 13,
+      "of": 13,
+      "rate": 1.0
+    },
+    "C2_tie_resolution": {
+      "passed": 10,
+      "of": 10,
+      "rate": 1.0
+    },
+    "C3_contextual_relevance": {
+      "passed": 12,
+      "of": 13,
+      "rate": 0.923
+    },
+    "C4a_counterfactual_claim": {
+      "passed": 12,
+      "of": 12,
+      "rate": 1.0
+    },
+    "C4b_decisive_feature_claim": {
+      "passed": 12,
+      "of": 12,
+      "rate": 1.0
+    },
+    "C4c_cited_words_beat_random": {
+      "passed": 12,
+      "of": 12,
+      "rate": 1.0
+    }
+  },
+  "C5_edit_operations_reproduce_candidate": {
+    "passed": 13,
+    "of": 13,
+    "rate": 1.0
+  },
+  "C6_calibration": {
+    "wrong_recommendations": 3,
+    "wrong_with_warning": 3,
+    "wrong_stated_with_high_confidence": [],
+    "wrong_and_applied_automatically": [
+      "A09:wagged->tagged (low)",
+      "A14:payed->played (low)"
+    ],
+    "right_recommendations": 47,
+    "right_with_high_confidence": 16,
+    "by_confidence": {
+      "high": {
+        "right": 16,
+        "wrong": 0
+      },
+      "medium": {
+        "right": 16,
+        "wrong": 0
+      },
+      "low": {
+        "right": 15,
+        "wrong": 3
+      }
+    }
+  },
+  "spell_checking_on_task_b": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 2,
+    "errors": 15,
+    "corrected_ok": 12,
+    "correct_tokens": 150,
+    "false_corrections": 0,
+    "precision": 1.0,
+    "recall": 0.8666666666666667,
+    "f1": 0.9285714285714286,
+    "correction_accuracy": 0.8,
+    "false_correction_rate": 0.0
+  },
+  "per_issue": [
+    {
+      "word": "tommorow",
+      "type": "non-word",
+      "status": "corrected",
+      "recommended": "tomorrow",
+      "gold": [
+        "tomorrow"
+      ],
+      "correct": true,
+      "confidence": "medium",
+      "c1_lexical": true,
+      "c1_combined": true,
+      "hard_case": false,
+      "c3_lexical": false,
+      "c3_combined": false,
+      "c5": true,
+      "id": "B01",
+      "category": "single-obvious"
+    },
+    {
+      "word": "enviroment",
+      "type": "non-word",
+      "status": "corrected",
+      "recommended": "environment",
+      "gold": [
+        "environment"
+      ],
+      "correct": true,
+      "confidence": "high",
+      "c1_lexical": true,
+      "c1_combined": true,
+      "hard_case": false,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 5.578,
+      "c4c_drop_random": -0.067,
+      "c5": true,
+      "id": "B02",
+      "category": "single-obvious"
+    },
+    {
+      "word": "seperate",
+      "type": "non-word",
+      "status": "corrected",
+      "recommended": "separate",
+      "gold": [
+        "separate"
+      ],
+      "correct": true,
+      "confidence": "high",
+      "c1_lexical": true,
+      "c1_combined": true,
+      "hard_case": false,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 1.614,
+      "c4c_drop_random": 0.126,
+      "c5": true,
+      "id": "B03",
+      "category": "single-obvious"
+    },
+    {
+      "word": "pn",
+      "type": "non-word",
+      "status": "corrected",
+      "recommended": "pen",
+      "gold": [
+        "pen"
+      ],
+      "correct": true,
+      "confidence": "high",
+      "c1_lexical": false,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 4.522,
+      "c4c_drop_random": 3.732,
+      "c5": true,
+      "id": "B04",
+      "category": "multiple-plausible"
+    },
+    {
+      "word": "cw",
+      "type": "non-word",
+      "status": "corrected",
+      "recommended": "cow",
+      "gold": [
+        "cow"
+      ],
+      "correct": true,
+      "confidence": "high",
+      "c1_lexical": true,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 11.108,
+      "c4c_drop_random": 6.332,
+      "c5": true,
+      "id": "B05",
+      "category": "multiple-plausible"
+    },
+    {
+      "word": "cr",
+      "type": "non-word",
+      "status": "corrected",
+      "recommended": "car",
+      "gold": [
+        "car"
+      ],
+      "correct": true,
+      "confidence": "high",
+      "c1_lexical": true,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 7.16,
+      "c4c_drop_random": 3.883,
+      "c5": true,
+      "id": "B06",
+      "category": "multiple-plausible"
+    },
+    {
+      "word": "quite",
+      "type": "real-word",
+      "status": "corrected",
+      "recommended": "quiet",
+      "gold": [
+        "quiet"
+      ],
+      "correct": true,
+      "confidence": "medium",
+      "c1_lexical": false,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 7.589,
+      "c4c_drop_random": 2.346,
+      "c5": true,
+      "id": "B07",
+      "category": "wrong-context"
+    },
+    {
+      "word": "desert",
+      "type": "real-word",
+      "status": "corrected",
+      "recommended": "dessert",
+      "gold": [
+        "dessert"
+      ],
+      "correct": true,
+      "confidence": "high",
+      "c1_lexical": false,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 6.377,
+      "c4c_drop_random": 3.482,
+      "c5": true,
+      "id": "B08",
+      "category": "wrong-context"
+    },
+    {
+      "word": "plain",
+      "type": "real-word",
+      "status": "corrected",
+      "recommended": "plane",
+      "gold": [
+        "plane"
+      ],
+      "correct": true,
+      "confidence": "high",
+      "c1_lexical": false,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 7.855,
+      "c4c_drop_random": -0.893,
+      "c5": true,
+      "id": "B09",
+      "category": "wrong-context"
+    },
+    {
+      "word": "here",
+      "type": "real-word",
+      "status": "corrected",
+      "recommended": "hear",
+      "gold": [
+        "hear"
+      ],
+      "correct": true,
+      "confidence": "medium",
+      "c1_lexical": false,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 12.395,
+      "c4c_drop_random": 5.902,
+      "c5": true,
+      "id": "B10",
+      "category": "phonetic"
+    },
+    {
+      "word": "pn",
+      "type": "non-word",
+      "status": "corrected",
+      "recommended": "pen",
+      "gold": [
+        "pen",
+        "pen",
+        "pan",
+        "pin"
+      ],
+      "correct": true,
+      "confidence": "low",
+      "c1_lexical": false,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 1.886,
+      "c4c_drop_random": -0.054,
+      "c5": true,
+      "id": "B16",
+      "category": "undetermined"
+    },
+    {
+      "word": "bech",
+      "type": "non-word",
+      "status": "uncertain",
+      "recommended": "beach",
+      "gold": [
+        "bench",
+        "bench",
+        "beach"
+      ],
+      "correct": true,
+      "confidence": "low",
+      "c1_lexical": true,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 3.406,
+      "c4c_drop_random": -1.438,
+      "c5": true,
+      "id": "B17",
+      "category": "undetermined"
+    },
+    {
+      "word": "mn",
+      "type": "non-word",
+      "status": "corrected",
+      "recommended": "men",
+      "gold": [
+        "man",
+        "man",
+        "men"
+      ],
+      "correct": true,
+      "confidence": "medium",
+      "c1_lexical": false,
+      "c1_combined": true,
+      "hard_case": true,
+      "c2_lexical": false,
+      "c2_combined": true,
+      "c3_lexical": false,
+      "c3_combined": true,
+      "c4a": true,
+      "c4b": true,
+      "c4c": true,
+      "c4c_drop_cited": 1.759,
+      "c4c_drop_random": -0.129,
+      "c5": true,
+      "id": "B18",
+      "category": "undetermined"
+    }
+  ]
+}

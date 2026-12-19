@@ -1,0 +1,21 @@
+LanguageTool 6.6
+B01 | The meeting has been moved to tommorow afternoon. | matches: 1
+    word='tommorow' rule=MORFOLOGIK_RULE_EN_US category=Possible Typo type=misspelling
+      message: Possible spelling mistake found.
+      suggestions(1): [tomorrow]
+B04 | She wrote the letter with a blue pn. | matches: 1
+    word='pn' rule=MORFOLOGIK_RULE_EN_US category=Possible Typo type=misspelling
+      message: Possible spelling mistake found.
+      suggestions(127): [in, on, an, PA, PC, PM]
+B08 | We ate chocolate ice cream for desert. | matches: 1
+    word='desert' rule=ENGLISH_WRONG_WORD_IN_CONTEXT_DESERT_DESSERT category=Commonly Confused Words type=misspelling
+      message: Possibly confused word: Did you mean 'dessert' (= a confectionery course that concludes a main meal) instead of 'desert' (= a barren area of landscape with little precipitation)?
+      suggestions(1): [dessert]
+B11 | Please right your name at the top of the page. | matches: 0
+B14 | Flipkart moved its microservices to Kubernetes last year. | matches: 0
+B16 | He picked up the pn. | matches: 1
+    word='pn' rule=MORFOLOGIK_RULE_EN_US category=Possible Typo type=misspelling
+      message: Possible spelling mistake found.
+      suggestions(127): [in, on, an, PA, PC, PM]
+A09 | The dog wagged its tale when we came home. | matches: 0
+B19 | The desert is very quiet at night. | matches: 0

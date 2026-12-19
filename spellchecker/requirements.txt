@@ -1,0 +1,7 @@
+# Tested with Python 3.9 - 3.13
+flask>=2.2
+torch>=2.0
+transformers>=4.30
+jellyfish>=1.0
+# only needed to rebuild the report figures (evaluation/make_figures.py)
+matplotlib>=3.5

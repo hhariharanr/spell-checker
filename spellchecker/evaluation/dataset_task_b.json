@@ -1,0 +1,41 @@
+{
+  "description": "Task B labelled evaluation dataset: 21 sentences, 3 per category. 'expected' is token-aligned with 'original'. 'acceptable' lists other corrections that are equally valid for a typed word. 'ideal' states the behaviour that is wanted when the sentence does not determine one correction.",
+  "categories": {
+    "single-obvious": "Misspelled word with a single obvious correction",
+    "multiple-plausible": "Misspelled word with several plausible candidates; context selects one",
+    "wrong-context": "Correctly spelled word used in an inappropriate context",
+    "phonetic": "Phonetically similar words with different meanings",
+    "domain-proper": "Domain terminology and proper nouns that should not be modified",
+    "undetermined": "The intended correction cannot be confidently determined from the context",
+    "correct": "Correct sentence that should remain unchanged"
+  },
+  "items": [
+    {"id": "B01", "category": "single-obvious", "original": "The meeting has been moved to tommorow afternoon.", "expected": "The meeting has been moved to tomorrow afternoon."},
+    {"id": "B02", "category": "single-obvious", "original": "We must protect the enviroment for our children.", "expected": "We must protect the environment for our children."},
+    {"id": "B03", "category": "single-obvious", "original": "Keep the raw and cooked food in seperate boxes.", "expected": "Keep the raw and cooked food in separate boxes."},
+
+    {"id": "B04", "category": "multiple-plausible", "original": "She wrote the letter with a blue pn.", "expected": "She wrote the letter with a blue pen."},
+    {"id": "B05", "category": "multiple-plausible", "original": "The farmer milked the cw every morning.", "expected": "The farmer milked the cow every morning."},
+    {"id": "B06", "category": "multiple-plausible", "original": "He parked the cr in front of the garage.", "expected": "He parked the car in front of the garage."},
+
+    {"id": "B07", "category": "wrong-context", "original": "The teacher asked the class to be quite.", "expected": "The teacher asked the class to be quiet."},
+    {"id": "B08", "category": "wrong-context", "original": "We ate chocolate ice cream for desert.", "expected": "We ate chocolate ice cream for dessert."},
+    {"id": "B09", "category": "wrong-context", "original": "The plain landed safely at the airport.", "expected": "The plane landed safely at the airport."},
+
+    {"id": "B10", "category": "phonetic", "original": "I can here the music from my room.", "expected": "I can hear the music from my room."},
+    {"id": "B11", "category": "phonetic", "original": "Please right your name at the top of the page.", "expected": "Please write your name at the top of the page."},
+    {"id": "B12", "category": "phonetic", "original": "The bride walked slowly down the isle.", "expected": "The bride walked slowly down the aisle."},
+
+    {"id": "B13", "category": "domain-proper", "original": "The patient with tachycardia was given metformin by Dr Subramanian.", "expected": "The patient with tachycardia was given metformin by Dr Subramanian."},
+    {"id": "B14", "category": "domain-proper", "original": "Flipkart moved its microservices to Kubernetes last year.", "expected": "Flipkart moved its microservices to Kubernetes last year."},
+    {"id": "B15", "category": "domain-proper", "original": "Lemmatization and tokenization are common steps in NLTK and spaCy.", "expected": "Lemmatization and tokenization are common steps in NLTK and spaCy."},
+
+    {"id": "B16", "category": "undetermined", "ideal": "flag 'pn' as uncertain and keep it", "original": "He picked up the pn.", "expected": "He picked up the pen.", "acceptable": {"pn": ["pen", "pan", "pin"]}},
+    {"id": "B17", "category": "undetermined", "ideal": "flag 'bech' as uncertain and keep it", "original": "We sat on the bech for an hour.", "expected": "We sat on the bench for an hour.", "acceptable": {"bech": ["bench", "beach"]}},
+    {"id": "B18", "category": "undetermined", "ideal": "flag 'mn' as uncertain and keep it", "original": "The mn arrived late.", "expected": "The man arrived late.", "acceptable": {"mn": ["man", "men"]}},
+
+    {"id": "B19", "category": "correct", "original": "The desert is very quiet at night.", "expected": "The desert is very quiet at night."},
+    {"id": "B20", "category": "correct", "original": "I can hear the plane from here.", "expected": "I can hear the plane from here."},
+    {"id": "B21", "category": "correct", "original": "Write the right answer in the space on the form.", "expected": "Write the right answer in the space on the form."}
+  ]
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intelligent Spell Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>Intelligent Spell Checker</h1>
+  <p class="sub">Context-aware detection, ranked candidates and evidence-based explanations</p>
+</header>
+
+<main>
+  <section class="card">
+    <label for="input">Enter text (one or more sentences)</label>
+    <textarea id="input" rows="5" spellcheck="false"
+      placeholder="Type or paste text here..."></textarea>
+    <div class="row">
+      <button id="check" class="primary">Check spelling</button>
+      <button id="sample" class="ghost">Load example</button>
+      <button id="clear" class="ghost">Clear</button>
+      <span id="status" class="status"></span>
+    </div>
+  </section>
+
+  <section id="results" hidden>
+    <div class="grid">
+      <div class="card">
+        <h2>Detected issues <span id="count" class="pill"></span></h2>
+        <p class="legend">
+          <span class="key nonword">non-word error</span>
+          <span class="key realword">real-word (context) error</span>
+          <span class="key uncertain">uncertain &ndash; original kept</span>
+          <span class="key kept">name / term left unchanged</span>
+        </p>
+        <div id="marked" class="textbox"></div>
+        <p class="hint">Click a highlighted word to see its candidates, scores and explanation.</p>
+      </div>
+
+      <div class="card" id="detail">
+        <h2>Correction candidates</h2>
+        <div id="detail-body"><p class="hint">No word selected.</p></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Original text</h2>
+        <div id="original" class="textbox plain"></div>
+      </div>
+      <div class="card">
+        <h2>Corrected text <span class="pill" id="applied"></span></h2>
+        <div id="corrected" class="textbox plain"></div>
+        <div class="row">
+          <button id="finalize" class="primary">Confirm final text</button>
+          <button id="copy" class="ghost">Copy</button>
+          <span id="final-status" class="status"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>All recommendations and ranking scores</h2>
+      <div class="scroll"><table id="summary"></table></div>
+      <p class="hint" id="meta"></p>
+    </div>
+  </section>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

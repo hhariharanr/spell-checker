@@ -1,0 +1,12 @@
+{
+  "description": "Contextual perturbation experiment. Each pair keeps the same target word and changes only the surrounding context. 'expected' is the correction wanted in each context (the same word means: leave unchanged).",
+  "pairs": [
+    {"id": "P1", "target": "bak", "a": {"text": "She went to the bak to deposit her salary.", "expected": "bank"}, "b": {"text": "He came bak home late last night.", "expected": "back"}},
+    {"id": "P2", "target": "pn", "a": {"text": "She wrote the letter with a blue pn.", "expected": "pen"}, "b": {"text": "He fried the eggs in a hot pn.", "expected": "pan"}},
+    {"id": "P3", "target": "bech", "a": {"text": "The children built sandcastles on the bech.", "expected": "beach"}, "b": {"text": "The old man sat on a wooden bech in the park.", "expected": "bench"}},
+    {"id": "P4", "target": "peace", "a": {"text": "I would like a peace of cake.", "expected": "piece"}, "b": {"text": "The two countries signed a peace agreement.", "expected": "peace"}},
+    {"id": "P5", "target": "form", "a": {"text": "The parcel came form Mumbai yesterday.", "expected": "from"}, "b": {"text": "Please fill in the form carefully.", "expected": "form"}},
+    {"id": "P6", "target": "desert", "a": {"text": "We ate chocolate ice cream for desert.", "expected": "dessert"}, "b": {"text": "Camels can survive for weeks in the desert.", "expected": "desert"}},
+    {"id": "P7", "target": "there", "a": {"text": "The children forgot there bags at school.", "expected": "their"}, "b": {"text": "I have never been there before.", "expected": "there"}}
+  ]
+}

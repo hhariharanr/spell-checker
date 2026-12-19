@@ -1,0 +1,7 @@
+@(#) International Ispell Version 3.2.06 (but really Hunspell 1.7.2)
+& tommorow 2 30: tomorrow, morrow
+& pn 15 33: on, pm, p, n, pen, pin, pan, pun, pwn, Jpn, pe, en, ps, pi, in
+& Flipkart 3 0: Flip kart, Flip-kart, Flippant
+& microservices 6 19: micro services, micro-services, microseisms, microscopes, microspores, microsomes
+& Kubernetes 1 36: Rubbernecks
+& pn 15 17: on, pm, p, n, pen, pin, pan, pun, pwn, Jpn, pe, en, ps, pi, in

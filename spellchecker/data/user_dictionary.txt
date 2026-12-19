@@ -1,0 +1,1 @@
+# Words the user chose to keep ("Add to dictionary" in the web interface).

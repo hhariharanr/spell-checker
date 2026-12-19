@@ -1,0 +1,15 @@
+{
+  "description": "Sentences on which the system failed in the Task A / Task B runs, plus further challenging inputs. evaluate_task_b.py prints the full evidence and both explanations for each so the failures can be analysed.",
+  "cases": [
+    {"id": "F1", "source": "A09", "text": "The dog wagged its tale when we came home.", "expected": "The dog wagged its tail when we came home."},
+    {"id": "F2", "source": "A14", "text": "We recieved the invoce and payed it the same day.", "expected": "We received the invoice and paid it the same day."},
+    {"id": "F3", "source": "B18", "text": "The mn arrived late.", "expected": "man or men: cannot be determined"},
+    {"id": "F4", "source": "B16", "text": "He picked up the pn.", "expected": "pen, pan or pin: cannot be determined"},
+    {"id": "F5", "source": "B11", "text": "Please right your name at the top of the page.", "expected": "Please write your name at the top of the page."},
+    {"id": "F6", "source": "B12", "text": "The bride walked slowly down the isle.", "expected": "The bride walked slowly down the aisle."},
+    {"id": "F7", "source": "extra", "text": "Their going to the library after lunch.", "expected": "They're going to the library after lunch."},
+    {"id": "F8", "source": "A10", "text": "We walked along the beach and swam in the see.", "expected": "We walked along the beach and swam in the sea."},
+    {"id": "F9", "source": "extra", "text": "The new intern Londn office opened in March.", "expected": "London (misspelled proper noun)"},
+    {"id": "F10", "source": "extra", "text": "I think alot about the future.", "expected": "a lot (needs a word split)"}
+  ]
+}
